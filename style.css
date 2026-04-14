@@ -1,0 +1,70 @@
+/* General Styling */
+body {
+    background-color: #f5f7fa;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: #1f2a33;
+}
+
+/* Hostel Box */
+.product-box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Main Image */
+.main-img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Thumbnail Images */
+.thumbnail img {
+    width: 70px;
+    height: 60px;
+    object-fit: cover;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 2px solid #ddd;
+    transition: 0.3s;
+}
+
+.thumbnail img:hover {
+    border: 2px solid #0d6efd;
+}
+
+/* Floating Buttons */
+.whatsapp-float, .phone-float {
+    position: fixed;
+    right: 20px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 24px;
+    color: white;
+    line-height: 55px;
+    z-index: 100;
+}
+
+.whatsapp-float {
+    bottom: 90px;
+    background: #25D366;
+}
+
+.phone-float {
+    bottom: 20px;
+    background: #007bff;
+}
+
+/* Footer */
+footer a {
+    text-decoration: none;
+}
